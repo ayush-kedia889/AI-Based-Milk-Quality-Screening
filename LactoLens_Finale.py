@@ -216,7 +216,9 @@ div[data-baseweb="input"] > div:focus-within, div[data-baseweb="select"] > div:f
 .stButton > button:active, [data-testid="stFormSubmitButton"] > button:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--ink); }
 .stButton > button[kind="primary"], [data-testid="stFormSubmitButton"] > button[kind="primary"] { background: var(--accent); color: #fff; border-color: var(--ink); }
 .stButton > button[kind="primary"]:hover { color: #fff; }
-.stButton > button:disabled { box-shadow: none; opacity: .45; }
+.stButton > button:disabled { box-shadow: none; opacity: 1; background: #e4e5f2; color: #4a4d6e; border-color: #9a9db5; cursor: not-allowed; }
+.stButton > button:disabled p, .stButton > button:disabled span { color: #4a4d6e !important; }
+.stButton > button[kind="primary"]:disabled { background: #e4e5f2; color: #4a4d6e; border-color: #9a9db5; }
 [data-testid="stForm"] { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 1.4rem 1.5rem; box-shadow: 5px 5px 0 var(--shadow); }
 [data-testid="stDataFrame"] { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 4px 4px 0 var(--shadow); }
 [data-testid="stTabs"] [role="tablist"] { gap: .3rem; border-bottom: 1px solid var(--line); }
